@@ -50,10 +50,10 @@ german-food.jpg       # test image
 
 ```
 this is indian food
-probability: 0.7470
+probability: 0.8863
 
 this is german food
-probability: 0.9398
+probability: 0.9895
 ```
 
 ---
